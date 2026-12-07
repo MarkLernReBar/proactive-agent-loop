@@ -9,6 +9,8 @@
 ![Dependencies: stdlib only](https://img.shields.io/badge/dependencies-stdlib%20only-brightgreen.svg)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+![proactive-agent-loop terminal walkthrough](assets/demo.gif)
+
 ## Why standard approaches break
 
 Scheduled agent loops fail in production when background jobs notify without rate limits, inject entire prose playbooks on every turn, or mutate live instructions from unreviewed runtime errors.
